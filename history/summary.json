@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "home-assistant",
     "status": "down",
-    "uptime": "84.01%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.28%",
-    "uptimeYear": "83.39%",
+    "uptime": "84.00%",
+    "uptimeDay": "94.57%",
+    "uptimeWeek": "99.22%",
+    "uptimeMonth": "96.10%",
+    "uptimeYear": "83.38%",
     "time": 823,
     "timeDay": 0,
     "timeWeek": 944,
@@ -107,7 +107,7 @@
       "2026-11-26": 556,
       "2026-11-27": 592,
       "2026-12-05": 483,
-      "2026-12-12": 0
+      "2026-12-12": 78
     }
   },
   {
