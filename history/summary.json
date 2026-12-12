@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "home-assistant",
     "status": "down",
-    "uptime": "84.00%",
-    "uptimeDay": "94.57%",
-    "uptimeWeek": "99.22%",
-    "uptimeMonth": "96.10%",
-    "uptimeYear": "83.38%",
+    "uptime": "83.95%",
+    "uptimeDay": "63.13%",
+    "uptimeWeek": "94.73%",
+    "uptimeMonth": "95.07%",
+    "uptimeYear": "83.29%",
     "time": 823,
     "timeDay": 0,
     "timeWeek": 944,
@@ -107,7 +107,7 @@
       "2026-11-26": 556,
       "2026-11-27": 592,
       "2026-12-05": 483,
-      "2026-12-12": 78
+      "2026-12-12": 531
     }
   },
   {
@@ -115,9 +115,9 @@
     "url": "$BOX_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "box",
-    "status": "up",
-    "uptime": "90.83%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "90.84%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "92.43%",
@@ -162,7 +162,8 @@
       "2026-07-29": 1440,
       "2026-07-28": 1440,
       "2026-07-27": 1440,
-      "2026-07-26": 1000
+      "2026-07-26": 1000,
+      "2026-12-12": 0
     }
   },
   {
