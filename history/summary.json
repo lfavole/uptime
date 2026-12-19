@@ -11,10 +11,10 @@
     "uptimeMonth": "89.18%",
     "uptimeYear": "82.81%",
     "time": 826,
-    "timeDay": 1189,
-    "timeWeek": 844,
-    "timeMonth": 901,
-    "timeYear": 865,
+    "timeDay": 951,
+    "timeWeek": 822,
+    "timeMonth": 895,
+    "timeYear": 864,
     "dailyMinutesDown": {
       "2025-12-21": 1199,
       "2025-12-20": 39,
@@ -123,9 +123,9 @@
     "uptimeMonth": "94.11%",
     "uptimeYear": "91.94%",
     "time": 667,
-    "timeDay": 1064,
-    "timeWeek": 961,
-    "timeMonth": 1000,
+    "timeDay": 874,
+    "timeWeek": 922,
+    "timeMonth": 990,
     "timeYear": 706,
     "dailyMinutesDown": {
       "2026-01-02": 1015,
@@ -174,17 +174,17 @@
     "url": "https://lfavole.fr",
     "icon": "https://icons.duckduckgo.com/ip3/lfavole.fr.ico",
     "slug": "mon-site",
-    "status": "down",
+    "status": "up",
     "uptime": "99.04%",
-    "uptimeDay": "98.43%",
-    "uptimeWeek": "91.17%",
-    "uptimeMonth": "96.48%",
+    "uptimeDay": "98.44%",
+    "uptimeWeek": "90.98%",
+    "uptimeMonth": "96.44%",
     "uptimeYear": "99.04%",
-    "time": 909,
-    "timeDay": 908,
-    "timeWeek": 782,
-    "timeMonth": 865,
-    "timeYear": 909,
+    "time": 908,
+    "timeDay": 808,
+    "timeWeek": 772,
+    "timeMonth": 860,
+    "timeYear": 908,
     "dailyMinutesDown": {
       "2026-06-28": 229,
       "2026-07-04": 282,
@@ -196,7 +196,7 @@
       "2026-12-16": 383,
       "2026-12-15": 448,
       "2026-12-18": 59,
-      "2026-12-19": 0
+      "2026-12-19": 20
     }
   }
 ]
